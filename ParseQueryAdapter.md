@@ -1,5 +1,5 @@
 ## Overview
-`ParseQueryAdapter` is an ListAdapter implementation powered by ParseQuery. It provides a layer of abstraction and allows you to easily display data from one of your Parse classes in your ListAdapterView of choice.
+`ParseQueryAdapter` is a ListAdapter implementation powered by ParseQuery. It provides a layer of abstraction and allows you to easily display data from one of your Parse classes in your ListAdapterView of choice.
 
 ## Usage
 1. Import and config Parse as described in [README.md](https://github.com/ParsePlatform/ParseUI-Android/blob/master/README.md).
