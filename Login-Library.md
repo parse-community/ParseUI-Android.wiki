@@ -31,13 +31,8 @@ twitter_consumer_key and twitter_consumer_secret
             android:value="true"/>
     </activity>
     ```
-3. Specify the following in `res/values/strings.xml` of your app
 
-    ```xml
-    <string name="parse_app_id">YOUR_PARSE_APP_ID</string>
-    <string name="parse_client_key">YOUR_PARSE_CLIENT_KEY</string>
-    ```
-4. To start the login flow from your own activity, you launch the `ParseLoginActivity` with two lines of code:
+3. To start the login flow from your own activity, you launch the `ParseLoginActivity` with two lines of code:
 
     ```java
     ParseLoginBuilder builder = new ParseLoginBuilder(MyActivity.this);
