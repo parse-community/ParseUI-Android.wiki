@@ -20,8 +20,8 @@
     ```java
     ParseFile parseFile = parseObject.getParseFile("image");
     ParseImageView parseImageView = (ParseImageView)findViewById(R.id.parse_image_view);
-    imageView.setParseFile(paresFile);
-    imageView.loadInBackground();
+    parseImageView.setParseFile(parseFile);
+    parseImageView.loadInBackground();
     ```
 
 ## Documentation
